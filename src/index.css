@@ -322,7 +322,7 @@ ul {
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
-//loader
+/* loader */
 .loader-container {
   display: flex;
   flex-direction: column;
