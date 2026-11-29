@@ -1,6 +1,11 @@
-function GalleryItem({ url, setSelectedImg }) {
+function GalleryItem({ url, setSelectedImg, alt }) {
   return (
-    <img src={url} className="image" onClick={() => setSelectedImg(url)} />
+    <img
+      src={url}
+      className="image"
+      alt={alt}
+      onClick={() => setSelectedImg(url)}
+    />
   );
 }
 

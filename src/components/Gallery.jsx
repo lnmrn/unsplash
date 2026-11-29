@@ -23,8 +23,6 @@ function Gallery() {
 
   const results = data?.results ?? [];
 
-  console.log(selectedImg);
-
   return (
     <section className="image-container">
       <h4>
@@ -38,8 +36,8 @@ function Gallery() {
         <GalleryItem
           key={result.id}
           url={result.urls.regular}
+          alt={result.alt_description}
           setSelectedImg={setSelectedImg}
-          selectedImg={selectedImg}
         />
       ))}
     </section>
