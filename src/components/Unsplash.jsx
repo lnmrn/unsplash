@@ -11,7 +11,7 @@ function Unsplash() {
     return () => {
       window.removeEventListener("scroll", hideUnsplash);
     };
-  });
+  }, []);
   return (
     <>
       {isVisible && (
