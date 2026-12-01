@@ -13,8 +13,8 @@ function App() {
       <Gallery />
       <Arrow />
       <footer className="footer">
-        Design is copyright &copy; of Dishpet. No AI was used in making of this
-        small app.
+        Design is copyright &copy; of <span className="highlight">Dishpet</span>
+        . No AI was used in making of this small app.
       </footer>
     </main>
   );

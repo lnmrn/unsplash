@@ -509,8 +509,9 @@ ul {
 }
 
 .footer {
-  margin-bottom: 15px;
+  width: 600px;
   font-family: "Rubik", sans-serif;
+  margin: 15px auto;
 }
 
 @media (max-width: 1146px) {
@@ -561,5 +562,10 @@ ul {
   .arrow-btn {
     bottom: 12px;
     right: 2px;
+  }
+
+  .footer {
+    width: 380px;
+    font-size: 10px;
   }
 }
