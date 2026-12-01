@@ -1,17 +1,25 @@
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 
 const AppContext = createContext();
 
+function getInitialTheme() {
+  const prefersDark = window.matchMedia("(prefers-color-scheme:dark)").matches;
+  return prefersDark;
+}
+
 function GlobalProvider({ children }) {
-  const [isDarkTheme, setDarkTheme] = useState(false);
+  const [isDarkTheme, setDarkTheme] = useState(() => getInitialTheme());
   const [query, setQuery] = useState("");
 
   function toggleDarkTheme() {
     const newTheme = !isDarkTheme;
     setDarkTheme(newTheme);
-    const body = document.querySelector("body");
-    body.classList.toggle("dark-theme", newTheme);
   }
+
+  useEffect(() => {
+    const body = document.querySelector("body");
+    body.classList.toggle("dark-theme", isDarkTheme);
+  }, [isDarkTheme]);
 
   return (
     <AppContext.Provider
